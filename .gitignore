@@ -1,0 +1,57 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VSCode
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+
+# Gemini CLI
+.gemini/
+
+# Compiled output
+/dist/
+/build/
+/tmp/
+
+# Log files
+*.log
+
+# dotenv files
+.env
+.env*.local
+
+# Editor Swap Files
+*~
+
